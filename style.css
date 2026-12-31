@@ -86,29 +86,52 @@ a {
   box-shadow: 0 0 15px rgba(255, 140, 90, 0.6);
 }
 
-/* Hamburger Button */
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Hamburger button - Desktop and Mobile */
 .menu-toggle {
-  display: none;
+  display: block;
   background: transparent;
   color: #fff;
   border: none;
   font-size: 30px;
   cursor: pointer;
+  z-index: 1001;
 }
 
-/* Mobile Navbar */
-@media (max-width: 768px) {
+/* Navbar hidden by default */
+.navbar {
+  display: none;
+  position: absolute;
+  top: 75px;
+  right: 5%;
+  width: 210px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  padding: 15px;
+  background: rgba(20, 20, 50, 0.95);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 15px;
+  z-index: 1000;
+}
 
-  .header {
-    justify-content: space-between;
-    position: relative;
-  }
+/* Show navbar when clicked */
+.navbar.open {
+  display: flex;
+}
 
-  .menu-toggle {
-    display: block;
-    z-index: 1001;
-  }
-
+.navbar a {
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+}
   .navbar {
     display: none;
     position: absolute;
