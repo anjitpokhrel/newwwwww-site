@@ -105,12 +105,14 @@ a {
   font-weight: 500;
   transition: 0.3s ease;
 }
+
 .navbar a:hover,
 .navbar a.active {
   color: #15132e;
   background: #ff8c5a;
   box-shadow: 0 0 15px rgba(255, 140, 90, 0.6);
 }
+
 .search {
     display: flex;
     align-items: center;

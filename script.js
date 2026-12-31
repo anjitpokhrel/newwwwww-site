@@ -16,7 +16,6 @@ links.forEach((link) => {
     });
 
     link.classList.add("active");
-
     navbar.classList.remove("open");
   });
 });
