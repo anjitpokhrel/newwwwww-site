@@ -56,36 +56,6 @@ a {
  
 
 
-/* Desktop Navbar */
-.navbar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 7px 10px;
-  background: rgba(30, 30, 66, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 50px;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
-}
-
-.navbar a {
-  padding: 11px 22px;
-  border-radius: 30px;
-  font-size: 15px;
-  font-weight: 500;
-  transition: 0.3s ease;
-}
-
-.navbar a:hover,
-.navbar a.active {
-  color: #15132e;
-  background: #ff8c5a;
-  box-shadow: 0 0 15px rgba(255, 140, 90, 0.6);
-}
-
 /* Header */
 .header {
   display: flex;
@@ -94,7 +64,7 @@ a {
   position: relative;
 }
 
-/* Hamburger button - Desktop and Mobile */
+/* Hamburger Button */
 .menu-toggle {
   display: block;
   background: transparent;
@@ -105,7 +75,7 @@ a {
   z-index: 1001;
 }
 
-/* Navbar hidden by default */
+/* Navbar Hidden by Default */
 .navbar {
   display: none;
   position: absolute;
@@ -117,47 +87,37 @@ a {
   gap: 5px;
   padding: 15px;
   background: rgba(20, 20, 50, 0.95);
-  border: 1px solid rgba(255,255,255,0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
   z-index: 1000;
 }
 
-/* Show navbar when clicked */
+/* Navbar Opens on Click */
 .navbar.open {
   display: flex;
 }
 
+/* Navbar Links */
 .navbar a {
-  text-align: center;
+  display: block;
+  width: 100%;
   padding: 12px;
+  text-align: center;
   border-radius: 10px;
-}
-  .navbar {
-    display: none;
-    position: absolute;
-    top: 75px;
-    right: 5%;
-    width: 200px;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 5px;
-    padding: 15px;
-    background: rgba(20, 20, 50, 0.95);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 15px;
-    z-index: 1000;
-  }
-
-  .navbar.open {
-    display: flex;
-  }
-
-  .navbar a {
-    text-align: center;
-    width: 100%;
-  }
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s ease;
 }
 
+/* Hover and Active Effect */
+.navbar a:hover,
+.navbar a.active {
+  color: #15132e;
+  background: #ff8c5a;
+  box-shadow: 0 0 15px rgba(255, 140, 90, 0.6);
+}
 .search {
     display: flex;
     align-items: center;
