@@ -1,89 +1,133 @@
-
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Newwwww</title>
+    <title>AnJit Website</title>
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
-</head>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+  </head>
 
-<body>
+  <body>
+    <header class="header">
+      <!-- Logo -->
+      <a href="#" class="logo"> AnJit </a>
 
-  <header class="header">
+      <div class="header-actions">
+        <!-- Search Bar -->
+        <form class="search" onsubmit="return false;">
+          <input
+            type="search"
+            placeholder="Type here to search"
+            aria-label="Search"
+          />
 
-    <a href="#" class="logo">AnJit</a>
+          <button type="submit" aria-label="Search">
+            <i class="ph ph-magnifying-glass"></i>
+          </button>
+        </form>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
-      <i class="ph ph-list"></i>
-    </button>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          type="button"
+        >
+          <i class="ph ph-list"></i>
+        </button>
 
-    <nav class="navbar" id="navbar">
-      <a href="#" class="active">Home</a>
-      <a href="#">About</a>
-      <a href="#">Services</a>
-      <a href="#">Design</a>
-      <a href="#">Contact</a>
-    </nav>
+        <nav class="navbar" id="navbar">
+          <a href="#" class="active">Home</a>
 
-    <form class="search" onsubmit="return false">
-      <input type="search" placeholder="Type here to search">
-      <button type="submit">
-        <i class="ph ph-magnifying-glass"></i>
-      </button>
-    </form>
+          <a href="#">About</a>
 
-  </header>
+          <a href="#">Services</a>
 
-  <main class="main">
+          <a href="#">Design</a>
 
-    <section class="hero">
-      <h1>WebSite making &amp;<br><span>coding practice</span></h1>
-
-      <br><br>
-
-      <p>
-        Hi, I'm <b>Anjit Pokhrel</b>. This is my Website. I love making
-        different types of website and I also love coding in my free time.
-        <br><br>
-        IF YOU WANT, YOU CAN JOIN WITH ME AND WE CAN MAKE MORE WEBSITE
-        LIKE THIS TOGETHER.
-      </p>
-
-      <a href="#" class="btn join">JOIN WITH ME</a>
-    </section>
-
-    <form class="login" onsubmit="return false;">
-      <h2>Login Here</h2>
-
-      <input type="email" placeholder="Enter Email Here" aria-label="Email" required>
-
-      <input type="password" placeholder="Enter Password Here" aria-label="Password" required>
-
-      <button type="submit" class="btn">Login</button>
-
-      <p>Don't have an account<br><a href="#">Sign up</a> here</p>
-
-      <small>Log in with</small>
-
-      <div class="social">
-        <a href="#" aria-label="Facebook">f</a>
-        <a href="#" aria-label="Google">G</a>
-        <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#">Contact</a>
+        </nav>
       </div>
-    </form>
+    </header>
 
-  </main>
+    <main class="main">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1>
+          WebSite making &amp;
+          <br />
+          <span>coding practice</span>
+        </h1>
 
-  <script src="script.js"></script>
+        <br />
+        <br />
 
-</body>
+        <p>
+          Hi, I'm <b>Anjit Pokhrel</b>. This is my Website. I love making
+          different types of website and I also love coding in my free time. And
+          this is also one of my websites.
+
+          <br />
+          <br />
+
+          IF YOU WANT, YOU CAN JOIN WITH ME AND WE CAN MAKE MORE WEBSITE LIKE
+          THIS TOGETHER.
+        </p>
+
+        <a href="#" class="btn join"> JOIN WITH ME </a>
+      </section>
+
+      <form class="login" onsubmit="return false;">
+        <h2>Login Here</h2>
+
+        <input
+          type="email"
+          placeholder="Enter Email Here"
+          aria-label="Email"
+          required
+        />
+
+        <input
+          type="password"
+          placeholder="Enter Password Here"
+          aria-label="Password"
+          required
+        />
+
+        <button type="submit" class="btn">Login</button>
+
+        <p>
+          Don't have an account
+          <br />
+          <a href="#">Sign up</a> here
+        </p>
+
+        <small>Log in with</small>
+
+        <div class="social">
+          <a href="#" aria-label="Facebook">f</a>
+
+          <a href="#" aria-label="Google">G</a>
+
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
 </html>
