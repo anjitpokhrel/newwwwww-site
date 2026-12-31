@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #fbfaf9;
+  --foreground: #0c0a09;
+  --primary: #fd5a1e;
+  --muted-foreground: #525252;
+}
+ 
+before: color: #525252; 
+after: color: var(--muted-foreground);
+
+body {
+  font-family: "Figtree", sans-serif;
+  min-height: 100vh;
+  color: #fff;
+  background:
+    linear-gradient(rgba(5, 8, 25, 0.9), rgba(5, 8, 25, 0.3)),
+    url("pic.jpg") center / cover no-repeat fixed,
+    linear-gradient(#060b1e, #5c4170 65%, #111a36) fixed;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 5%;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ff8c5a;
+
+    font-weight: 700;
+}
+.logo span {
+  font-size: 20px;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 7px 10px;
+  background: rgba(30, 30, 66, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.navbar a {
+  padding: 11px 22px;
+  border-radius: 30px;
+  font-size: 15px;
+
+     font-weight: 500;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #15132e;
+  background: linear-gradient(90deg, #ff8c5a, #ff8c5a);
+  box-shadow: 0 0 15px #ff8c5a(90, 101, 255, 0.6);
+}
+
+.search {
+  display: flex;
+  width: 300px;
+  padding: 4px;
+  background: rgba(30, 30, 66, 0.8);
+  border: 2px solid #6c6aa8;
+  border-radius: 50px;
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 14px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 14px;
+}
+
+.search:focus-within {
+  border-color: #ff8c5a;
+}
+
+.search button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 30px;
+  background: #ff8c5a;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 70px 5% 40px;
+}
+
+.hero {
+  max-width: 780px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 4.5vw, 58px);
+  letter-spacing: 1px;
+  line-height: 0.89;
+
+   font-weight: 525;
+}
+
+.hero h1 span {
+  color: #ffffff;
+  font-size: 1.3em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  line-height: 1.8;
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff8c5a;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffa77d;
+}
+
+.join {
+  padding: 12px 48px;
+}
+
+.login {
+  width: 320px;
+  flex-shrink: 0;
+  padding: 28px 25px;
+  text-align: center;
+  background: rgba(14, 16, 40, 0.82);
+  border-radius: 10px;
+}
+
+.login h2 {
+  background: #fff;
+  color: #ff8c5a;
+  font-size: 22px;
+  padding: 9px;
+  border-radius: 10px;
+}
+
+.login input {
+  width: 100%;
+  margin-top: 30px;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #ff8c5a;
+  outline: none;
+  color: #fff;
+  font-size: 15px;
+}
+
+.login input::placeholder {
+  color: #fff;
+}
+
+.login .btn {
+  width: 100%;
+  margin: 30px 0 20px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.login p {
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+.login p a {
+  color: #ff8c5a;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.social a {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ff8c5a;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.social a:hover {
+  background: #ff8c5a;
+}
+
+@media (max-width: 900px) {
+  .header {
+    justify-content: center;
+  }
+  .main {
+    flex-direction: column;
+    padding-top: 30px;
+  }
+  .navbar a {
+    padding: 9px 14px;
+  }
+  .login {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+p {
+    font-weight: 400;
+}
