@@ -120,26 +120,29 @@ a {
     transition: opacity 0.3s ease;
 }
 
-.search:hover input,
-.search:focus-within input {
-    opacity: 1;
-    padding: 0 10px;
+.search {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    background: rgba(30, 30, 66, 0.8);
+    border: 2px solid #6c6aa8;
+    border-radius: 50px;
+    overflow: hidden;
+    transition: width 0.4s ease;
+    z-index: 10;
 }
 
-.search input::placeholder {
-    color: #ccc;
-}
-
-.search button {
-    flex-shrink: 0;
-    width: 32px;
-    height: 32px;
-    border: none;
-    border-radius: 50%;
-    background: #ff8c5a;
-    color: #fff;
-    font-size: 18px;
-    cursor: pointer;
+.search:hover,
+.search:focus-within {
+    width: 280px;
+    border-color: #ff8c5a;
 }
 
 .main {
