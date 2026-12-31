@@ -53,6 +53,8 @@ a {
 .logo span {
   font-size: 20px;
 }
+ 
+
 
 .navbar {
   display: flex;
@@ -80,6 +82,52 @@ a {
   color: #15132e;
   background: linear-gradient(90deg, #ff8c5a, #ff8c5a);
   box-shadow: 0 0 15px #ff8c5a(90, 101, 255, 0.6);
+}
+ 
+ .menu-toggle {
+    display: none;
+    background: transparent;
+    color: #fff;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        justify-content: space-between;
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1001;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 5%;
+        width: 200px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+        padding: 15px;
+        background: rgba(20, 20, 50, 0.95);
+        border-radius: 15px;
+        z-index: 1000;
+    }
+
+    .navbar.open {
+        display: flex;
+    }
+
+    .navbar a {
+        text-align: center;
+        width: 100%;
+    }
 }
 
 .search {
