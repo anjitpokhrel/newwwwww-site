@@ -174,11 +174,18 @@ a {
   cursor: pointer;
   transition: 0.3s;
 }
-
-.btn:hover {
-  background: #ffa77d;
+.btn {
+    transition: transform 0.2s ease, background 0.3s ease;
 }
 
+.btn:hover {
+    background: #ffa77d;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
 .join {
   padding: 12px 48px;
 }
