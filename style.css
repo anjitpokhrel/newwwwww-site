@@ -56,10 +56,12 @@ a {
  
 
 
+/* Desktop Navbar */
 .navbar {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  align-items: center;
   gap: 10px;
   padding: 7px 10px;
   background: rgba(30, 30, 66, 0.65);
@@ -73,61 +75,64 @@ a {
   padding: 11px 22px;
   border-radius: 30px;
   font-size: 15px;
-
-     font-weight: 500;
+  font-weight: 500;
+  transition: 0.3s ease;
 }
 
 .navbar a:hover,
 .navbar a.active {
   color: #15132e;
-  background: linear-gradient(90deg, #ff8c5a, #ff8c5a);
-  box-shadow: 0 0 15px #ff8c5a(90, 101, 255, 0.6);
-}
- 
- .menu-toggle {
-    display: none;
-    background: transparent;
-    color: #fff;
-    border: none;
-    font-size: 30px;
-    cursor: pointer;
+  background: #ff8c5a;
+  box-shadow: 0 0 15px rgba(255, 140, 90, 0.6);
 }
 
+/* Hamburger Button */
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* Mobile Navbar */
 @media (max-width: 768px) {
 
-    .header {
-        justify-content: space-between;
-        position: relative;
-    }
+  .header {
+    justify-content: space-between;
+    position: relative;
+  }
 
-    .menu-toggle {
-        display: block;
-        z-index: 1001;
-    }
+  .menu-toggle {
+    display: block;
+    z-index: 1001;
+  }
 
-    .navbar {
-        display: none;
-        position: absolute;
-        top: 80px;
-        right: 5%;
-        width: 200px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 5px;
-        padding: 15px;
-        background: rgba(20, 20, 50, 0.95);
-        border-radius: 15px;
-        z-index: 1000;
-    }
+  .navbar {
+    display: none;
+    position: absolute;
+    top: 75px;
+    right: 5%;
+    width: 200px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding: 15px;
+    background: rgba(20, 20, 50, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    z-index: 1000;
+  }
 
-    .navbar.open {
-        display: flex;
-    }
+  .navbar.open {
+    display: flex;
+  }
 
-    .navbar a {
-        text-align: center;
-        width: 100%;
-    }
+  .navbar a {
+    text-align: center;
+    width: 100%;
+  }
 }
 
 .search {
