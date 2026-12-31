@@ -8,12 +8,15 @@ menuToggle.addEventListener("click", () => {
 const links = document.querySelectorAll(".navbar a");
 
 links.forEach((link) => {
-  link.addEventListener("click", () => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+
     links.forEach((item) => {
       item.classList.remove("active");
     });
 
     link.classList.add("active");
+
     navbar.classList.remove("open");
   });
 });

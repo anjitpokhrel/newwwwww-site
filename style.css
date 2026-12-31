@@ -56,7 +56,6 @@ a {
  
 
 
-/* Header */
 .header {
   display: flex;
   align-items: center;
@@ -64,7 +63,6 @@ a {
   position: relative;
 }
 
-/* Hamburger Button */
 .menu-toggle {
   display: block;
   background: transparent;
@@ -75,7 +73,6 @@ a {
   z-index: 1001;
 }
 
-/* Navbar Hidden by Default */
 .navbar {
   display: none;
   position: absolute;
@@ -94,12 +91,10 @@ a {
   z-index: 1000;
 }
 
-/* Navbar Opens on Click */
 .navbar.open {
   display: flex;
 }
 
-/* Navbar Links */
 .navbar a {
   display: block;
   width: 100%;
@@ -110,8 +105,6 @@ a {
   font-weight: 500;
   transition: 0.3s ease;
 }
-
-/* Hover and Active Effect */
 .navbar a:hover,
 .navbar a.active {
   color: #15132e;
