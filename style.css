@@ -11,10 +11,15 @@
   --primary: #fd5a1e;
   --muted-foreground: #525252;
 }
- 
-before: color: #525252; 
-after: color: var(--muted-foreground);
 
+.element::before {
+  color: #525252;
+}
+
+/* After */
+.element::after {
+  color: var(--muted-foreground);
+}
 body {
   font-family: "Figtree", sans-serif;
   min-height: 100vh;
